@@ -24,9 +24,9 @@ G92	Set current position to coordinates given
 
 ##M-codes
 
-M4	Query status. 								(Unique to the V3)
+M4	Query status.
 
-M5	Reset Status and clears error flag. 					(Unique to the V3)
+M5	Reset Status and clears error flag.
 
 M20	List SD Card.
 
